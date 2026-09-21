@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "c033bd5df6d57b8042a6416f",
+  "owner": "yvwunsfuc",
+  "repo": "page-1a1e9e0b2ade2f126e7a280e",
+  "title": "彩虹云",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1a1e9e0b2ade2f126e7a280e",
+      "a": "彩虹云",
+      "b": "机场官网线路发布页",
+      "entity": "彩虹云",
+      "brand": "彩虹云",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "eb5e366aafa93b754de7c8ebd07968a7b574d0d571c61879821ce52ec83942d8",
+      "content": {
+        "primary_entity": "彩虹云",
+        "keyword1": "彩虹云",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，彩虹云提供基础版、旗舰版与团队版三档订阅，分别对应每月 100GB、300GB 与 1000GB 极速流量，设备在线数量从 3 台到 20 台逐级提升。旗舰版配备 IPLC 专线并针对游戏加速优化，团队版则开放 VIP 专属高带宽节点与企业定制路由。选择时先确认常用设备的数量与每月大致流量，再横向比较月付和年付价格，按年付通常更划算。",
+          "AI_HERO_SUBTITLE": "多套餐适配不同设备与用量",
+          "AI_HERO_INTRO": "彩虹云面向跨境访问需求提供多档加速订阅，覆盖基础版、旗舰版和团队版，月付与年付灵活可选，按设备数量和流量需求匹配对应套餐。",
+          "AI_VISUAL_TITLE": "彩虹云订阅套餐一览",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 3 至 20 台设备",
+          "AI_HIGHLIGHT_2": "月流量 100GB 至 1000GB 可选",
+          "AI_HIGHLIGHT_3": "旗舰版配备 IPLC 专线加速",
+          "AI_FEATURES_TITLE": "套餐与设备适配",
+          "AI_FEATURES_INTRO": "从设备数量、流量额度和线路类型三个角度挑选合适的彩虹云订阅。",
+          "AI_FEATURE_TITLE_1": "按设备数选档",
+          "AI_FEATURE_TEXT_1": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按常用终端数量直接对应即可。",
+          "AI_FEATURE_TITLE_2": "按流量定套餐",
+          "AI_FEATURE_TEXT_2": "每月 100GB 适合轻度浏览，300GB 满足多设备日常，1000GB 面向团队与高负载使用。",
+          "AI_FEATURE_TITLE_3": "按期付费更划算",
+          "AI_FEATURE_TEXT_3": "三个档位均提供月付与年付，按年付价格明显低于按月累计，长期使用更适合年付。",
+          "AI_CLIENTS_TITLE": "客户端选择建议",
+          "AI_CLIENTS_INTRO": "根据操作系统选择对应客户端，导入订阅后即可使用，具体支持情况以客户端文档为准。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，按需选择。",
+          "AI_GUIDE_TITLE": "三步完成使用",
+          "AI_GUIDE_INTRO": "先选套餐，再对照设备适配要求，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "根据常用设备数量和每月流量，在基础版、旗舰版、团队版中选定一档。",
+          "AI_STEP_TITLE_2": "核对适配",
+          "AI_STEP_TEXT_2": "确认设备操作系统与客户端匹配，检查套餐支持的在线设备数量是否够用。",
+          "AI_STEP_TITLE_3": "导入订阅",
+          "AI_STEP_TEXT_3": "获取订阅信息后，依照所选客户端文档完成导入与配置，即可正常连接。",
+          "AI_FAQ_TITLE": "常见疑问",
+          "AI_FAQ_INTRO": "订阅导入、设备限制、付费周期与套餐升级。",
+          "AI_FAQ_QUESTION_1": "彩虹云套餐可以随时升级吗？",
+          "AI_FAQ_ANSWER_1": "可以在套餐页面选择更高档位。升级后流量与设备上限按新套餐执行，具体差价计算以购买流程显示为准。",
+          "AI_FAQ_QUESTION_2": "一个订阅能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_2": "基础版 3 台，旗舰版 5 台，团队版 20 台。设备数量指同时在线数，超出的设备需要先断开再连接。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "使用期限不同。年付在总价上低于按月累计，例如旗舰版年付 ¥350，相当于按月付费的优惠价格。",
+          "AI_FAQ_QUESTION_4": "订阅信息应该怎么导入客户端？",
+          "AI_FAQ_ANSWER_4": "复制订阅地址后，在所选客户端的订阅或配置入口添加即可。不同客户端界面略有差异，按对应文档操作。",
+          "AI_FAQ_QUESTION_5": "团队版的定制路由指什么？",
+          "AI_FAQ_ANSWER_5": "团队版可根据企业网络结构配置专属路由走向，并配有专属客户经理协助对接，适合多终端协作场景。",
+          "AI_CLOSING_TITLE": "选对套餐，连接更顺畅",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求挑好档位，按客户端文档完成订阅导入即可开始使用。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "oqaiaq.cn",
+    "host": "oqaiaq.cn"
+  },
+  "file_hashes": {
+    "index.html": "ed8ee25e27ec8ec026cac6d616e368ad2ef1218d196bbb7f515efacc40e1467d",
+    "sitemap.xml": "c682efaccc775ed305f6ab620dae02e9786e11a7f15a9129e0222ea821c95d3c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "7cc780743011ba54cfdb8a731c6b2d67e9e06dfd59df2b2bbc393b0198ec13f8",
+    "robots.txt": "0878c8bee2c5b88b3e0f0a51a6c3d7439cdfd0831d05e020dbd76dd5dec59175",
+    "1c68f2be907eee54dd1e44e8c5fa2550.txt": "bc296f5dcd2b0d0025bd8a0f0af427f5feb73a7efafbed76fc5ea7805eeb900b"
+  },
+  "revision": "fecbaae10b5a151190d3eeb70983539467eb0692a02a0a2b6c14e0f6e296fbda"
+}
